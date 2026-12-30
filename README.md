@@ -1,13 +1,26 @@
 # Ta Có Hệ Thống
 
-Bản phát hành mod cho Vạn Kiếp Tu Tiên.
+Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này sẽ thay thế kênh kia.
 
-[**Tải Ta-Co-He-Thong.zip**](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip)
+| Kênh | Phiên bản | Cách cập nhật |
+|---|---|---|
+| [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.11.7 | Trong mục Mods của game, chọn **Kiểm bản mới** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.5 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
-Trong game, vào **Cấu hình → Mods → Cài mod → Cài từ link** và dán đường dẫn sau.
+## Cài bằng link của game
+
+Vào **Cấu hình → Mods → Cài mod → Cài từ link** rồi dán đường dẫn bản chính.
 
 ```text
 https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip
 ```
 
-Sao lưu kiếp đang chơi trước khi cập nhật. Trong phần cài đặt của Ta Có Hệ Thống, bấm **Cập nhật** để kiểm tra và cài bản mới. Có thể bật **Tự động cập nhật Ta Có Hệ Thống** để tải bản mới từ kho này khi mở game. Mặc định tùy chọn này tắt. Lưu game rồi tải lại trang để áp dụng bản đã tải.
+Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng của game một lần để có nút BETA. Nếu cài bằng tệp, hãy dùng đường dẫn trên để game ghi nhận nguồn cập nhật. Không dán đường dẫn BETA vào ô cài từ link.
+
+## Dùng thử BETA
+
+Bản chính v0.11.7 giữ nội dung v0.11.6 và bổ sung bộ cập nhật hai kênh. BETA v0.12.5 có thêm Giáo phái Phù Thủy, Pride IF và các thay đổi từ dòng 0.12.
+
+**Sao lưu kiếp trước khi chuyển kênh.** Bật **Tự kiểm tra BETA khi mở game** để nhận lời nhắc. Mod chỉ tải và cài BETA sau khi bạn đồng ý. Bấm Hủy để giữ nguyên bản đang dùng. Sau khi cài, lưu game và tải lại trang.
+
+Để quay lại bản chính, dùng **Kiểm bản mới** của game rồi kiểm tra số phiên bản trước khi xác nhận. Nếu game không hiện lựa chọn đổi bản, dùng lại link bản chính ở trên. Dữ liệu riêng của BETA có thể không tương thích với phiên bản thấp hơn.
