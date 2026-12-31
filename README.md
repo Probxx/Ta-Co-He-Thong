@@ -5,7 +5,7 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
 | [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.11.7 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.5 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.6 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
 ## Cài bằng link của game
 
@@ -19,7 +19,7 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 
 ## Dùng thử BETA
 
-Bản chính v0.11.7 giữ nội dung v0.11.6 và bổ sung bộ cập nhật hai kênh. BETA v0.12.5 có thêm Giáo phái Phù Thủy, Pride IF và các thay đổi từ dòng 0.12.
+Bản chính v0.11.7 giữ nội dung v0.11.6 và bổ sung bộ cập nhật hai kênh. BETA v0.12.6 có thêm Giáo phái Phù Thủy, Pride IF và các thay đổi từ dòng 0.12.
 
 **Sao lưu kiếp trước khi chuyển kênh.** Bật **Tự kiểm tra BETA khi mở game** để nhận lời nhắc. Mod chỉ tải và cài BETA sau khi bạn đồng ý. Bấm Hủy để giữ nguyên bản đang dùng. Sau khi cài, lưu game và tải lại trang.
 
