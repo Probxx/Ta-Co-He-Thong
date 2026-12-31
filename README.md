@@ -5,7 +5,7 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
 | [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.8 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.6 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.9 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
 ## Cài bằng link của game
 
@@ -21,7 +21,7 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 
 Bản chính v0.12.8 đã tích hợp các thay đổi từ dòng 0.12. Nhiệm vụ có địa điểm dùng chỉ đường của game. Vạn Tinh Chất có biểu tượng riêng theo loại và bậc. Thải Sắc có thể sinh mọi hệ trong kinh mạch.
 
-BETA v0.12.6 hiện cũ hơn bản chính. Nút cập nhật BETA sẽ chỉ đề nghị cài khi có phiên bản cao hơn bản đang dùng.
+BETA v0.12.9 sửa lỗi treo Dungeon hạng A, hiển thị Bulma trong danh sách NPC và chặn quái Saiya xuất hiện ngẫu nhiên. Nút cập nhật BETA sẽ chỉ đề nghị cài khi có phiên bản cao hơn bản đang dùng.
 
 **Sao lưu kiếp trước khi chuyển kênh.** Bật **Tự kiểm tra BETA khi mở game** để nhận lời nhắc. Mod chỉ tải và cài BETA sau khi bạn đồng ý. Bấm Hủy để giữ nguyên bản đang dùng. Sau khi cài, lưu game và tải lại trang.
 
