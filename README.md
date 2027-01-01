@@ -5,7 +5,7 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
 | [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.24 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.31 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.32 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
 ## Cài bằng link của game
 
@@ -20,6 +20,8 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 ## Dùng thử BETA
 
 Bản chính v0.12.24 tương thích với game 0.3.7b. Bản này bổ sung đồng đội, cập nhật nhiệm vụ và hỗ trợ hệ Quang cho Cyber Tu Tiên cùng Thánh Thể.
+
+BETA v0.12.32 đặt mốc hồi quy đầu kiếp, bỏ chuyển vật phẩm, cập nhật Sloth và Pride. Thêm Mili, nội tại Bạn chí cốt và 7 biểu tượng chức năng.
 
 BETA v0.12.31 thêm sự kiện Một bàn tay chìa ra. Để mở Pride, hãy từ chối giúp đỡ trong chuyến đi đầu của Envy, hồi quy, gia nhập tông môn ma đạo và chọn Kết liễu 5 lần trong cùng kiếp.
 
