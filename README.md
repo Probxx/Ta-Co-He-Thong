@@ -5,7 +5,7 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
 | [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.9 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.19 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.20 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
 ## Cài bằng link của game
 
@@ -20,6 +20,8 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 ## Dùng thử BETA
 
 Bản chính v0.12.9 đã tích hợp các thay đổi từ dòng 0.12. Nhiệm vụ có địa điểm dùng chỉ đường của game. Vạn Tinh Chất có biểu tượng riêng theo loại và bậc. Thải Sắc có thể sinh mọi hệ trong kinh mạch.
+
+BETA v0.12.20 bổ sung ảnh nữ cho các mô bản trừ IF GUY. Bạn chí cốt có thể chọn giới tính, quay tên hoặc tự nhập tên. Hệ số từng thuộc tính được làm tròn đến hai chữ số thập phân.
 
 BETA v0.12.19 thêm hai khởi đầu cho Phàm nhân. Chọn Bạn chí cốt để cùng Lâm Vũ lên đường. Mỗi thuộc tính có hệ số riêng. Bảy chức năng trong shop có biểu tượng mới. Nhiệm vụ mod dùng chung khung Tình trạng của game.
 
