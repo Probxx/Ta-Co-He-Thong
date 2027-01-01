@@ -5,7 +5,7 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
 | [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.9 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.15 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.16 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
 ## Cài bằng link của game
 
@@ -20,6 +20,8 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 ## Dùng thử BETA
 
 Bản chính v0.12.9 đã tích hợp các thay đổi từ dòng 0.12. Nhiệm vụ có địa điểm dùng chỉ đường của game. Vạn Tinh Chất có biểu tượng riêng theo loại và bậc. Thải Sắc có thể sinh mọi hệ trong kinh mạch.
+
+BETA v0.12.16 dùng chung bảng Nhân vật gốc cho nhân vật chính và đồng đội cốt truyện. Chức năng đang thử nghiệm, chưa có đồng đội nào được mở khóa.
 
 BETA v0.12.15 cho phép thu gọn bảng nhiệm vụ mod bằng nút cờ và giữ chỉ đường. Trên điện thoại, bảng mặc định thu gọn. Khung đồng đội cốt truyện đang thử nghiệm, chưa mở nhân vật nào.
 
