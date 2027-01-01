@@ -5,7 +5,7 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
 | [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.24 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.24 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.25 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
 ## Cài bằng link của game
 
@@ -20,6 +20,8 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 ## Dùng thử BETA
 
 Bản chính v0.12.24 tương thích với game 0.3.7b. Bản này bổ sung đồng đội, cập nhật nhiệm vụ và hỗ trợ hệ Quang cho Cyber Tu Tiên cùng Thánh Thể.
+
+BETA v0.12.25 cập nhật theo game 0.3.7c. Địch dùng linh lực khởi đầu của game. Giáp Nano dừng khi lượt bị ngắt hoặc trận đã kết thúc.
 
 BETA v0.12.24 tương thích game 0.3.7b. Cập nhật tên Lõi Quang trong Cyber Tu Tiên và bổ sung hệ mới cho linh căn đủ hệ của Thánh Thể trong kiếp cũ.
 
