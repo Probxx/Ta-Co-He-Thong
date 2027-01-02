@@ -5,7 +5,7 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
 | [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.24 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.38 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.39 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
 ## Cài bằng link của game
 
@@ -20,6 +20,8 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 ## Dùng thử BETA
 
 Bản chính v0.12.24 tương thích với game 0.3.7b. Bản này bổ sung đồng đội, cập nhật nhiệm vụ và hỗ trợ hệ Quang cho Cyber Tu Tiên cùng Thánh Thể.
+
+BETA v0.12.39 dùng hiệu ứng mở kiếp của game khi hồi quy và khung mô tả hiệu ứng gốc cho nội tại đồng đội.
 
 BETA v0.12.38 thêm truy tung, tiềm hành và giải trận cho Witch Cult. Tổ đội tà ma phân vai và tranh vật tư tại bãi săn. Tối ưu chiến đấu và bế quan.
 
