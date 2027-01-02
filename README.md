@@ -4,8 +4,16 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
-| [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.24 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.44 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.25 | Trong mục Mods của game, chọn **Kiểm bản mới** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.45 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+
+Bản chính v0.12.25 và BETA v0.12.45 đã bỏ chế độ Test, ô nhập mã và các thao tác thử nghiệm. Bản chính giữ các tính năng của v0.12.24.
+
+## Quyền riêng tư
+
+Mod lưu tiến trình qua hệ thống lưu của game. Mốc hồi quy có thể chứa trạng thái thế giới, dữ liệu nhân vật và danh sách mã mod trong IndexedDB của trình duyệt. Hãy cân nhắc trước khi chia sẻ tệp lưu.
+
+Tự kiểm tra BETA mặc định tắt. Khi bạn bật hoặc kiểm tra thủ công, mod đọc thông tin phiên bản từ GitHub và hỏi trước khi tải bản cập nhật. Yêu cầu này không gửi tệp lưu, danh sách mod hay cookie đăng nhập. GitHub có thể nhận địa chỉ IP và thông tin trình duyệt khi bạn truy cập hoặc tải tệp. Game gốc và các mod khác có thể xử lý dữ liệu theo cách riêng.
 
 ## Cài bằng link của game
 
@@ -21,7 +29,7 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 
 Bản chính v0.12.24 tương thích với game 0.3.7b. Bản này bổ sung đồng đội, cập nhật nhiệm vụ và hỗ trợ hệ Quang cho Cyber Tu Tiên cùng Thánh Thể.
 
-BETA v0.12.44 giữ vị trí cuộn khi chọn mục. Trong kiếp, bảng Hệ Thống dùng kích thước bảng Nhân vật, bỏ viền ngoài và tiêu đề, chỉ hiện điểm ở Tài nguyên. Nhập mã vẫn có ở Bến Vong Xuyên.
+BETA v0.12.44 giữ vị trí cuộn khi chọn mục. Trong kiếp, bảng Hệ Thống dùng kích thước bảng Nhân vật, bỏ viền ngoài và tiêu đề, chỉ hiện điểm ở Tài nguyên.
 
 BETA v0.12.43 hiển thị cảnh giới đồng đội phía trên nội tại. Mỗi nhân vật chỉ hiện ô Thương thế của chính mình.
 
