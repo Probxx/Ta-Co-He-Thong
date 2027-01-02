@@ -5,7 +5,7 @@ Mod cho Vạn Kiếp Tu Tiên. Hai kênh dùng chung mã mod. Cài kênh này s�
 | Kênh | Phiên bản | Cách cập nhật |
 |---|---|---|
 | [Bản chính](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/Ta-Co-He-Thong.zip) | v0.12.24 | Trong mục Mods của game, chọn **Kiểm bản mới** |
-| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.43 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
+| [BETA](https://raw.githubusercontent.com/Probxx/Ta-Co-He-Thong/main/beta/Ta-Co-He-Thong.zip) | v0.12.44 | Trong cài đặt Ta Có Hệ Thống, chọn **Cập nhật BETA** |
 
 ## Cài bằng link của game
 
@@ -20,6 +20,8 @@ Nếu đang dùng v0.11.6 hoặc cũ hơn, hãy cập nhật qua chức năng c�
 ## Dùng thử BETA
 
 Bản chính v0.12.24 tương thích với game 0.3.7b. Bản này bổ sung đồng đội, cập nhật nhiệm vụ và hỗ trợ hệ Quang cho Cyber Tu Tiên cùng Thánh Thể.
+
+BETA v0.12.44 giữ vị trí cuộn khi chọn mục. Trong kiếp, bảng Hệ Thống dùng kích thước bảng Nhân vật, bỏ viền ngoài và tiêu đề, chỉ hiện điểm ở Tài nguyên. Nhập mã vẫn có ở Bến Vong Xuyên.
 
 BETA v0.12.43 hiển thị cảnh giới đồng đội phía trên nội tại. Mỗi nhân vật chỉ hiện ô Thương thế của chính mình.
 
